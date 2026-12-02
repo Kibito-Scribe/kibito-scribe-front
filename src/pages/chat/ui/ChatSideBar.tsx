@@ -1,5 +1,6 @@
 import { Logo } from '@/shared/ui/logo'
 import { MessageSquare, Plus } from 'lucide-react'
+import { ProfileMenu } from './ProfileMenu'
 
 const conversations = ['Apostila: Aula 03 - Funções', 'Resumo do módulo 2', 'Roteiro de stories']
 
@@ -39,12 +40,7 @@ export function ChatSidebar() {
       </nav>
 
       <div className="border-t border-ctp-surface0 p-3">
-        <div className="flex items-center gap-3 rounded-lg px-2 py-2">
-          <div className="grid size-8 place-items-center rounded-full bg-ctp-surface1 text-sm font-medium">
-            L
-          </div>
-          <span className="text-sm text-ctp-subtext1">Lucas</span>
-        </div>
+         <ProfileMenu />
       </div>
     </aside>
   )
